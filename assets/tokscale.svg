@@ -10,9 +10,9 @@
   <line x1="22" y1="60" x2="578" y2="60" stroke="rgba(255,255,255,0.09)"/>
   <g data-readout="usage">
   <text x="22" y="82" fill="#A8B3C5" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace">tokens</text>
-  <text x="578" y="82" fill="#40c463" font-size="13" font-weight="600" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace" data-fit-max-width="320">46,629,285,630</text>
+  <text x="578" y="82" fill="#40c463" font-size="13" font-weight="600" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace" data-fit-max-width="320">46,632,280,330</text>
   <text x="22" y="106" fill="#A8B3C5" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace">cost</text>
-  <text x="578" y="106" fill="#3FB950" font-size="13" font-weight="600" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace" data-fit-max-width="320">$42.3K</text>
+  <text x="578" y="106" fill="#3FB950" font-size="13" font-weight="600" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace" data-fit-max-width="320">$42.4K</text>
   <text x="22" y="130" fill="#A8B3C5" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace">rank.tokens</text>
   <text x="578" y="130" fill="#F4F7FB" font-size="13" font-weight="600" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace" data-fit-max-width="320">#617</text>
   </g>
@@ -407,7 +407,7 @@
   <rect x="569.67" y="194.00" width="8.33" height="8.33" rx="2.0" fill="#191F2B"><title>2026-11-29 · level 0</title></rect>
   </g>
   <g data-card-footer-y="295">
-  <text x="22" y="295" fill="#A8B3C5" font-size="10" font-family="Figtree, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" data-fit-max-width="460">Updated Nov 28, 2026 (UTC)</text>
+  <text x="22" y="295" fill="#A8B3C5" font-size="10" font-family="Figtree, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" data-fit-max-width="460">Updated Nov 29, 2026 (UTC)</text>
   <text x="578" y="295" fill="#A8B3C5" font-size="10" text-anchor="end" font-family="Figtree, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" data-fit-max-width="78">tokscale.ai</text>
   </g>
 </svg>

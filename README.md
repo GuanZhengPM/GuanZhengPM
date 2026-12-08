@@ -12,7 +12,7 @@
 
 </div>
 
-## 🛠 Selected Projects · 代表项目
+## 🛠 Recent · 最近
 
 <table>
 <thead>

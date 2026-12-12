@@ -34,6 +34,10 @@
 </tr>
 <tr><td colspan="2"><b>Tools · 工具</b></td></tr>
 <tr>
+  <td><a href="https://github.com/GuanZhengPM/Mewstellation"><img src="./assets/mewstellation.png" width="22" height="22" align="middle" alt=""> 喵星座 · Mewstellation</a></td>
+  <td>A coding agent skill that tracks what maintainers build and star, then recommends projects in and beyond your GitHub network.<br>沿着你和关注的人点过的 Star，发现仓库作者的新作和收藏，也推荐圈外项目。</td>
+</tr>
+<tr>
   <td><a href="https://github.com/GuanZhengPM/paper-resume">纸页简历 · paper-resume</a></td>
   <td>Markdown resume tool built for agent collaboration: live one-page PDF rendering with CLI and Skill interfaces so agents handle edits directly.<br>面向 Agent 协作的 Markdown 简历工具：支持 Markdown 编写、实时渲染 PDF 并自动排成一页，提供 CLI 与 Skill 供 Agent 直接修改。</td>
 </tr>

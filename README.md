@@ -34,7 +34,7 @@
 </tr>
 <tr><td colspan="2"><b>Tools · 工具</b></td></tr>
 <tr>
-  <td><a href="https://github.com/GuanZhengPM/Mewstellation"><img src="./assets/mewstellation.png" width="22" height="22" align="middle" alt=""> 喵星座 · Mewstellation</a></td>
+  <td><a href="https://github.com/GuanZhengPM/Mewstellation">喵星座 · Mewstellation</a></td>
   <td>A coding agent skill that tracks what maintainers build and star, then recommends projects in and beyond your GitHub network.<br>沿着你和关注的人点过的 Star，发现仓库作者的新作和收藏，也推荐圈外项目。</td>
 </tr>
 <tr>

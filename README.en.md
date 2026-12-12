@@ -1,4 +1,4 @@
-**I build coding agents and ASR products.**<br>
+**Coding Agents · ASR · Job Search & Recruiting**<br>
 [Blog](https://guanzhengpm.github.io/)&nbsp;·&nbsp;[Google&nbsp;Scholar](https://scholar.google.com/citations?user=QZ43KEIAAAAJ)&nbsp;·&nbsp;[简体中文](README.md)
 
 <picture>
@@ -26,6 +26,14 @@ A coding agent skill that discovers GitHub projects based on your stars, develop
 
 **[paper-resume](https://github.com/GuanZhengPM/paper-resume)**<br>
 A local resume editor with agent collaboration. Import existing resumes, edit content, automatically adjust layouts and export PDFs, or let your coding agent handle the edits.
+
+### Research
+
+**[KeyASRBench](https://arxiv.org/abs/2611.10852)** &nbsp; <sub>arXiv&nbsp;preprint&nbsp;·&nbsp;Nov&nbsp;2026</sub><br>
+ASR models with similar overall accuracy can differ sharply in how well they recognize keywords. We built a Chinese–English benchmark to measure that gap.
+
+**[From Matching Models to Recruiting Agents](https://arxiv.org/abs/2609.04286)** &nbsp; <sub>arXiv&nbsp;preprint&nbsp;·&nbsp;Sep&nbsp;2026</sub><br>
+We trace the evolution of AI in recruiting from job matching and recommendation systems to autonomous recruiting agents. As AI takes on entire recruiting tasks, how should we redefine and assess its capabilities?
 
 <details>
 <summary>Token usage · Tokscale</summary>

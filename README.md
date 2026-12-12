@@ -1,4 +1,4 @@
-**我在做 Coding Agent 和 ASR 产品。**<br>
+**Coding Agent · ASR · 求职招聘**<br>
 [博客](https://guanzhengpm.github.io/)&nbsp;·&nbsp;[Google&nbsp;Scholar](https://scholar.google.com/citations?user=QZ43KEIAAAAJ)&nbsp;·&nbsp;[English](README.en.md)
 
 <picture>
@@ -26,6 +26,14 @@
 
 **[纸页简历 · paper-resume](https://github.com/GuanZhengPM/paper-resume)**<br>
 一款支持 Agent 协作的本地简历编辑器。导入已有简历，直接编辑正文、自动排版并导出 PDF，也可以让 Agent 帮你修改内容和调整版式。
+
+### 研究论文
+
+**[KeyASRBench](https://arxiv.org/abs/2611.10852)** &nbsp; <sub>arXiv&nbsp;预印本&nbsp;·&nbsp;2026.11</sub><br>
+整体识别准确率相近的 ASR 模型，在关键词识别能力上可能存在显著差异。我们构建了中英双语评测基准，量化这一差距。
+
+**[From Matching Models to Recruiting Agents](https://arxiv.org/abs/2609.04286)** &nbsp; <sub>arXiv&nbsp;预印本&nbsp;·&nbsp;2026.09</sub><br>
+系统梳理 AI 招聘从人岗匹配模型、推荐系统到自主招聘 Agent 的技术演进，探讨当 AI 开始执行完整招聘任务时，应该如何重新定义和评估它的能力。
 
 <details>
 <summary>Token 使用记录 · Tokscale</summary>

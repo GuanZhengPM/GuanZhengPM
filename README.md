@@ -2,10 +2,10 @@
 [博客](https://guanzhengpm.github.io/)&nbsp;·&nbsp;[Google&nbsp;Scholar](https://scholar.google.com/citations?user=QZ43KEIAAAAJ)&nbsp;·&nbsp;[English](README.en.md)
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/sky-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/sky-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/sky-dark.svg">
-  <img src="assets/sky.svg" width="100%" alt="北京天坛祈年殿、央视总部大楼和中国尊，屋顶上有观星的奶牛猫、写代码的小熊猫和听播客翻译的暹罗猫">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/sky-mobile-dark.svg?v=2">
+  <source media="(max-width: 600px)" srcset="assets/sky-mobile.svg?v=2">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/sky-dark.svg?v=2">
+  <img src="assets/sky.svg?v=2" width="100%" alt="北京天坛祈年殿、央视总部大楼和中国尊，屋顶上有观星的奶牛猫、写代码的小熊猫和听播客翻译的暹罗猫">
 </picture>
 
 ### Coding Agent

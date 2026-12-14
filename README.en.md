@@ -2,10 +2,10 @@
 [Blog](https://guanzhengpm.github.io/)&nbsp;·&nbsp;[Google&nbsp;Scholar](https://scholar.google.com/citations?user=QZ43KEIAAAAJ)&nbsp;·&nbsp;[简体中文](README.md)
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/sky-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/sky-mobile.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/sky-dark.svg">
-  <img src="assets/sky.svg" width="100%" alt="The Temple of Heaven, CCTV Headquarters and China Zun with a stargazing cat, a coding red panda, and a Siamese cat transcribing podcasts">
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/sky-mobile-dark.svg?v=2">
+  <source media="(max-width: 600px)" srcset="assets/sky-mobile.svg?v=2">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/sky-dark.svg?v=2">
+  <img src="assets/sky.svg?v=2" width="100%" alt="The Temple of Heaven, CCTV Headquarters and China Zun with a stargazing cat, a coding red panda, and a Siamese cat transcribing podcasts">
 </picture>
 
 ### Coding Agents

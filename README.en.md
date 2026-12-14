@@ -5,7 +5,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/sky-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/sky-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/sky-dark.svg">
-  <img src="assets/sky.svg" width="100%" alt="The Temple of Heaven, CCTV Headquarters and China Zun with a stargazing cat and a red panda coding">
+  <img src="assets/sky.svg" width="100%" alt="The Temple of Heaven, CCTV Headquarters and China Zun with a stargazing cat, a coding red panda, and a Siamese cat transcribing podcasts">
 </picture>
 
 ### Coding Agents
@@ -26,6 +26,9 @@ A coding agent skill that discovers GitHub projects based on your stars, develop
 
 **[paper-resume](https://github.com/GuanZhengPM/paper-resume)**<br>
 A local resume editor with agent collaboration. Import existing resumes, edit content, automatically adjust layouts and export PDFs, or let your coding agent handle the edits.
+
+**[Siamese Transcript · interview-transcript-zh-pdf](https://github.com/GuanZhengPM/interview-transcript-zh-pdf)**<br>
+An agent skill for podcasts, roundtables and interviews. Locates official transcripts or runs local ASR (`mlx-whisper`) with bidirectional hotword protection, fixes domain ASR errors while keeping English technical terms, and exports a minimalist monochrome A4 Chinese PDF.
 
 ### Research
 

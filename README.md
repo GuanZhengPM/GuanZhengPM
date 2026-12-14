@@ -5,7 +5,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/sky-mobile-dark.svg">
   <source media="(max-width: 600px)" srcset="assets/sky-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/sky-dark.svg">
-  <img src="assets/sky.svg" width="100%" alt="北京天坛祈年殿、央视总部大楼和中国尊，屋顶上有观星的猫和写代码的小熊猫">
+  <img src="assets/sky.svg" width="100%" alt="北京天坛祈年殿、央视总部大楼和中国尊，屋顶上有观星的奶牛猫、写代码的小熊猫和听播客翻译的暹罗猫">
 </picture>
 
 ### Coding Agent
@@ -26,6 +26,9 @@
 
 **[纸页简历 · paper-resume](https://github.com/GuanZhengPM/paper-resume)**<br>
 一款支持 Agent 协作的本地简历编辑器。导入已有简历，直接编辑正文、自动排版并导出 PDF，也可以让 Agent 帮你修改内容和调整版式。
+
+**[暹罗译本 · interview-transcript-zh-pdf](https://github.com/GuanZhengPM/interview-transcript-zh-pdf)**<br>
+一款面向播客、圆桌与深度访谈的 Agent Skill。自动溯源并获取完整文字稿（支持本地长录音 `mlx-whisper` 转写与双向热词保护），修正 ASR 术语错词、保留核心英文词汇，并导出极简黑白 A4 中文 PDF。
 
 ### 研究论文
 

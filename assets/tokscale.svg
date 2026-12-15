@@ -10,11 +10,11 @@
   <line x1="22" y1="60" x2="578" y2="60" stroke="rgba(255,255,255,0.09)"/>
   <g data-readout="usage">
   <text x="22" y="82" fill="#A8B3C5" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace">tokens</text>
-  <text x="578" y="82" fill="#40c463" font-size="13" font-weight="600" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace" data-fit-max-width="320">49,717,971,480</text>
+  <text x="578" y="82" fill="#40c463" font-size="13" font-weight="600" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace" data-fit-max-width="320">51,355,588,465</text>
   <text x="22" y="106" fill="#A8B3C5" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace">cost</text>
-  <text x="578" y="106" fill="#3FB950" font-size="13" font-weight="600" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace" data-fit-max-width="320">$47.8K</text>
+  <text x="578" y="106" fill="#3FB950" font-size="13" font-weight="600" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace" data-fit-max-width="320">$48.9K</text>
   <text x="22" y="130" fill="#A8B3C5" font-size="12" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace">rank.tokens</text>
-  <text x="578" y="130" fill="#F4F7FB" font-size="13" font-weight="600" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace" data-fit-max-width="320">#658</text>
+  <text x="578" y="130" fill="#F4F7FB" font-size="13" font-weight="600" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, Liberation Mono, monospace" data-fit-max-width="320">#643</text>
   </g>
   <line x1="22" y1="146" x2="578" y2="146" stroke="rgba(255,255,255,0.09)"/>
   <g data-contribution-panel="true" data-bottom="279.7">
@@ -247,8 +247,8 @@
   <rect x="337.85" y="204.53" width="8.53" height="8.53" rx="2.0" fill="#2e7745"><title>2026-07-13 · level 1</title></rect>
   <rect x="337.85" y="215.06" width="8.53" height="8.53" rx="2.0" fill="#2e7745"><title>2026-07-14 · level 1</title></rect>
   <rect x="337.85" y="225.58" width="8.53" height="8.53" rx="2.0" fill="#2e7745"><title>2026-07-15 · level 1</title></rect>
-  <rect x="337.85" y="236.11" width="8.53" height="8.53" rx="2.0" fill="#40c463"><title>2026-07-16 · level 3</title></rect>
-  <rect x="337.85" y="246.64" width="8.53" height="8.53" rx="2.0" fill="#9be9a8"><title>2026-07-17 · level 4</title></rect>
+  <rect x="337.85" y="236.11" width="8.53" height="8.53" rx="2.0" fill="#30a14e"><title>2026-07-16 · level 2</title></rect>
+  <rect x="337.85" y="246.64" width="8.53" height="8.53" rx="2.0" fill="#40c463"><title>2026-07-17 · level 3</title></rect>
   <rect x="337.85" y="257.17" width="8.53" height="8.53" rx="2.0" fill="#2e7745"><title>2026-07-18 · level 1</title></rect>
   <rect x="348.38" y="194.00" width="8.53" height="8.53" rx="2.0" fill="#191F2B"><title>2026-07-19 · level 0</title></rect>
   <rect x="348.38" y="204.53" width="8.53" height="8.53" rx="2.0" fill="#2e7745"><title>2026-07-20 · level 1</title></rect>
@@ -299,7 +299,7 @@
   <rect x="411.55" y="236.11" width="8.53" height="8.53" rx="2.0" fill="#9be9a8"><title>2026-09-03 · level 4</title></rect>
   <rect x="411.55" y="246.64" width="8.53" height="8.53" rx="2.0" fill="#2e7745"><title>2026-09-04 · level 1</title></rect>
   <rect x="411.55" y="257.17" width="8.53" height="8.53" rx="2.0" fill="#2e7745"><title>2026-09-05 · level 1</title></rect>
-  <rect x="422.08" y="194.00" width="8.53" height="8.53" rx="2.0" fill="#30a14e"><title>2026-09-06 · level 2</title></rect>
+  <rect x="422.08" y="194.00" width="8.53" height="8.53" rx="2.0" fill="#2e7745"><title>2026-09-06 · level 1</title></rect>
   <rect x="422.08" y="204.53" width="8.53" height="8.53" rx="2.0" fill="#2e7745"><title>2026-09-07 · level 1</title></rect>
   <rect x="422.08" y="215.06" width="8.53" height="8.53" rx="2.0" fill="#2e7745"><title>2026-09-08 · level 1</title></rect>
   <rect x="422.08" y="225.58" width="8.53" height="8.53" rx="2.0" fill="#2e7745"><title>2026-09-09 · level 1</title></rect>
@@ -311,7 +311,7 @@
   <rect x="432.60" y="215.06" width="8.53" height="8.53" rx="2.0" fill="#2e7745"><title>2026-09-15 · level 1</title></rect>
   <rect x="432.60" y="225.58" width="8.53" height="8.53" rx="2.0" fill="#30a14e"><title>2026-09-16 · level 2</title></rect>
   <rect x="432.60" y="236.11" width="8.53" height="8.53" rx="2.0" fill="#2e7745"><title>2026-09-17 · level 1</title></rect>
-  <rect x="432.60" y="246.64" width="8.53" height="8.53" rx="2.0" fill="#40c463"><title>2026-09-18 · level 3</title></rect>
+  <rect x="432.60" y="246.64" width="8.53" height="8.53" rx="2.0" fill="#30a14e"><title>2026-09-18 · level 2</title></rect>
   <rect x="432.60" y="257.17" width="8.53" height="8.53" rx="2.0" fill="#2e7745"><title>2026-09-19 · level 1</title></rect>
   <rect x="443.13" y="194.00" width="8.53" height="8.53" rx="2.0" fill="#30a14e"><title>2026-09-20 · level 2</title></rect>
   <rect x="443.13" y="204.53" width="8.53" height="8.53" rx="2.0" fill="#2e7745"><title>2026-09-21 · level 1</title></rect>
@@ -319,10 +319,10 @@
   <rect x="443.13" y="225.58" width="8.53" height="8.53" rx="2.0" fill="#2e7745"><title>2026-09-23 · level 1</title></rect>
   <rect x="443.13" y="236.11" width="8.53" height="8.53" rx="2.0" fill="#2e7745"><title>2026-09-24 · level 1</title></rect>
   <rect x="443.13" y="246.64" width="8.53" height="8.53" rx="2.0" fill="#2e7745"><title>2026-09-25 · level 1</title></rect>
-  <rect x="443.13" y="257.17" width="8.53" height="8.53" rx="2.0" fill="#30a14e"><title>2026-09-26 · level 2</title></rect>
-  <rect x="453.66" y="194.00" width="8.53" height="8.53" rx="2.0" fill="#30a14e"><title>2026-09-27 · level 2</title></rect>
+  <rect x="443.13" y="257.17" width="8.53" height="8.53" rx="2.0" fill="#2e7745"><title>2026-09-26 · level 1</title></rect>
+  <rect x="453.66" y="194.00" width="8.53" height="8.53" rx="2.0" fill="#2e7745"><title>2026-09-27 · level 1</title></rect>
   <rect x="453.66" y="204.53" width="8.53" height="8.53" rx="2.0" fill="#30a14e"><title>2026-09-28 · level 2</title></rect>
-  <rect x="453.66" y="215.06" width="8.53" height="8.53" rx="2.0" fill="#30a14e"><title>2026-09-29 · level 2</title></rect>
+  <rect x="453.66" y="215.06" width="8.53" height="8.53" rx="2.0" fill="#2e7745"><title>2026-09-29 · level 1</title></rect>
   <rect x="453.66" y="225.58" width="8.53" height="8.53" rx="2.0" fill="#2e7745"><title>2026-09-30 · level 1</title></rect>
   <rect x="453.66" y="236.11" width="8.53" height="8.53" rx="2.0" fill="#2e7745"><title>2026-10-01 · level 1</title></rect>
   <rect x="453.66" y="246.64" width="8.53" height="8.53" rx="2.0" fill="#2e7745"><title>2026-10-02 · level 1</title></rect>
@@ -336,7 +336,7 @@
   <rect x="464.19" y="257.17" width="8.53" height="8.53" rx="2.0" fill="#30a14e"><title>2026-10-10 · level 2</title></rect>
   <rect x="474.72" y="194.00" width="8.53" height="8.53" rx="2.0" fill="#30a14e"><title>2026-10-11 · level 2</title></rect>
   <rect x="474.72" y="204.53" width="8.53" height="8.53" rx="2.0" fill="#30a14e"><title>2026-10-12 · level 2</title></rect>
-  <rect x="474.72" y="215.06" width="8.53" height="8.53" rx="2.0" fill="#30a14e"><title>2026-10-13 · level 2</title></rect>
+  <rect x="474.72" y="215.06" width="8.53" height="8.53" rx="2.0" fill="#2e7745"><title>2026-10-13 · level 1</title></rect>
   <rect x="474.72" y="225.58" width="8.53" height="8.53" rx="2.0" fill="#2e7745"><title>2026-10-14 · level 1</title></rect>
   <rect x="474.72" y="236.11" width="8.53" height="8.53" rx="2.0" fill="#2e7745"><title>2026-10-15 · level 1</title></rect>
   <rect x="474.72" y="246.64" width="8.53" height="8.53" rx="2.0" fill="#2e7745"><title>2026-10-16 · level 1</title></rect>
@@ -354,10 +354,10 @@
   <rect x="495.77" y="225.58" width="8.53" height="8.53" rx="2.0" fill="#2e7745"><title>2026-10-28 · level 1</title></rect>
   <rect x="495.77" y="236.11" width="8.53" height="8.53" rx="2.0" fill="#30a14e"><title>2026-10-29 · level 2</title></rect>
   <rect x="495.77" y="246.64" width="8.53" height="8.53" rx="2.0" fill="#2e7745"><title>2026-10-30 · level 1</title></rect>
-  <rect x="495.77" y="257.17" width="8.53" height="8.53" rx="2.0" fill="#30a14e"><title>2026-10-31 · level 2</title></rect>
+  <rect x="495.77" y="257.17" width="8.53" height="8.53" rx="2.0" fill="#2e7745"><title>2026-10-31 · level 1</title></rect>
   <rect x="506.30" y="194.00" width="8.53" height="8.53" rx="2.0" fill="#191F2B"><title>2026-11-01 · level 0</title></rect>
   <rect x="506.30" y="204.53" width="8.53" height="8.53" rx="2.0" fill="#2e7745"><title>2026-11-02 · level 1</title></rect>
-  <rect x="506.30" y="215.06" width="8.53" height="8.53" rx="2.0" fill="#30a14e"><title>2026-11-03 · level 2</title></rect>
+  <rect x="506.30" y="215.06" width="8.53" height="8.53" rx="2.0" fill="#2e7745"><title>2026-11-03 · level 1</title></rect>
   <rect x="506.30" y="225.58" width="8.53" height="8.53" rx="2.0" fill="#2e7745"><title>2026-11-04 · level 1</title></rect>
   <rect x="506.30" y="236.11" width="8.53" height="8.53" rx="2.0" fill="#30a14e"><title>2026-11-05 · level 2</title></rect>
   <rect x="506.30" y="246.64" width="8.53" height="8.53" rx="2.0" fill="#2e7745"><title>2026-11-06 · level 1</title></rect>
@@ -377,7 +377,7 @@
   <rect x="527.36" y="246.64" width="8.53" height="8.53" rx="2.0" fill="#2e7745"><title>2026-11-20 · level 1</title></rect>
   <rect x="527.36" y="257.17" width="8.53" height="8.53" rx="2.0" fill="#2e7745"><title>2026-11-21 · level 1</title></rect>
   <rect x="537.89" y="194.00" width="8.53" height="8.53" rx="2.0" fill="#2e7745"><title>2026-11-22 · level 1</title></rect>
-  <rect x="537.89" y="204.53" width="8.53" height="8.53" rx="2.0" fill="#30a14e"><title>2026-11-23 · level 2</title></rect>
+  <rect x="537.89" y="204.53" width="8.53" height="8.53" rx="2.0" fill="#2e7745"><title>2026-11-23 · level 1</title></rect>
   <rect x="537.89" y="215.06" width="8.53" height="8.53" rx="2.0" fill="#2e7745"><title>2026-11-24 · level 1</title></rect>
   <rect x="537.89" y="225.58" width="8.53" height="8.53" rx="2.0" fill="#2e7745"><title>2026-11-25 · level 1</title></rect>
   <rect x="537.89" y="236.11" width="8.53" height="8.53" rx="2.0" fill="#2e7745"><title>2026-11-26 · level 1</title></rect>
@@ -396,9 +396,10 @@
   <rect x="558.94" y="225.58" width="8.53" height="8.53" rx="2.0" fill="#2e7745"><title>2026-12-09 · level 1</title></rect>
   <rect x="558.94" y="236.11" width="8.53" height="8.53" rx="2.0" fill="#2e7745"><title>2026-12-10 · level 1</title></rect>
   <rect x="558.94" y="246.64" width="8.53" height="8.53" rx="2.0" fill="#2e7745"><title>2026-12-11 · level 1</title></rect>
-  <rect x="558.94" y="257.17" width="8.53" height="8.53" rx="2.0" fill="#9be9a8"><title>2026-12-12 · level 4</title></rect>
+  <rect x="558.94" y="257.17" width="8.53" height="8.53" rx="2.0" fill="#40c463"><title>2026-12-12 · level 3</title></rect>
   <rect x="569.47" y="194.00" width="8.53" height="8.53" rx="2.0" fill="#2e7745"><title>2026-12-13 · level 1</title></rect>
-  <rect x="569.47" y="204.53" width="8.53" height="8.53" rx="2.0" fill="#30a14e"><title>2026-12-14 · level 2</title></rect>
+  <rect x="569.47" y="204.53" width="8.53" height="8.53" rx="2.0" fill="#9be9a8"><title>2026-12-14 · level 4</title></rect>
+  <rect x="569.47" y="215.06" width="8.53" height="8.53" rx="2.0" fill="#191F2B"><title>2026-12-15 · level 0</title></rect>
   </g>
   <g data-card-footer-y="296">
   <text x="22" y="296" fill="#A8B3C5" font-size="10" font-family="Figtree, -apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" data-fit-max-width="460">Updated Dec 14, 2026 (UTC)</text>

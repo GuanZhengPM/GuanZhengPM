@@ -1,12 +1,17 @@
 **Coding Agents · ASR · Job Search & Recruiting**<br>
 [Blog](https://guanzhengpm.github.io/)&nbsp;·&nbsp;[Google&nbsp;Scholar](https://scholar.google.com/citations?user=QZ43KEIAAAAJ)&nbsp;·&nbsp;[简体中文](README.md)
 
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/sky-mobile-dark.svg?v=2">
-  <source media="(max-width: 600px)" srcset="assets/sky-mobile.svg?v=2">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/sky-dark.svg?v=2">
-  <img src="assets/sky.svg?v=2" width="100%" alt="The Temple of Heaven, CCTV Headquarters and China Zun with a stargazing cat, a coding red panda, and a Siamese cat transcribing podcasts">
-</picture>
+<div><picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/sky-mobile-dark.svg?v=3">
+  <source media="(max-width: 600px)" srcset="assets/sky-mobile.svg?v=3">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/sky-dark.svg?v=3">
+  <img src="assets/sky.svg?v=3" width="100%" align="top" alt="The Temple of Heaven, CCTV Headquarters and China Zun with a stargazing cat, a coding red panda, and a Siamese cat transcribing podcasts">
+</picture><a href="https://tokscale.ai/u/GuanZhengPM"><picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/tokscale-mobile-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/tokscale-mobile.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/tokscale-dark.svg">
+  <img src="assets/tokscale-en.svg" width="100%" align="top" alt="Coding Agent Token Usage · Tokscale">
+</picture></a></div>
 
 ### Coding Agents
 
@@ -37,14 +42,3 @@ ASR models with similar overall accuracy can differ sharply in how well they rec
 
 **[From Matching Models to Recruiting Agents](https://arxiv.org/abs/2609.04286)** &nbsp; <sub>arXiv&nbsp;preprint&nbsp;·&nbsp;Sep&nbsp;2026</sub><br>
 We trace the evolution of AI in recruiting from job matching and recommendation systems to autonomous recruiting agents. As AI takes on entire recruiting tasks, how should we redefine and assess its capabilities?
-
-<br>
-
-<a href="https://tokscale.ai/u/GuanZhengPM">
-  <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/tokscale-mobile-dark.svg">
-    <source media="(max-width: 600px)" srcset="assets/tokscale-mobile.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="assets/tokscale-dark.svg">
-    <img src="assets/tokscale-en.svg" width="100%" alt="Coding Agent Token Usage · Tokscale">
-  </picture>
-</a>

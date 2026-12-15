@@ -38,9 +38,13 @@
 **[From Matching Models to Recruiting Agents](https://arxiv.org/abs/2609.04286)** &nbsp; <sub>arXiv&nbsp;预印本&nbsp;·&nbsp;2026.09</sub><br>
 系统梳理 AI 招聘从人岗匹配模型、推荐系统到自主招聘 Agent 的技术演进，探讨当 AI 开始执行完整招聘任务时，应该如何重新定义和评估它的能力。
 
-<details>
-<summary>Token 使用记录 · Tokscale</summary>
+<br>
 
-<a href="https://tokscale.ai/u/GuanZhengPM"><img width="600" src="./assets/tokscale.svg" alt="Token 使用记录"></a>
-
-</details>
+<a href="https://tokscale.ai/u/GuanZhengPM">
+  <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/tokscale-zh-mobile-dark.svg">
+    <source media="(max-width: 600px)" srcset="assets/tokscale-zh-mobile.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/tokscale-zh-dark.svg">
+    <img src="assets/tokscale-zh.svg" width="100%" alt="Coding Agent Token 使用记录 · Tokscale">
+  </picture>
+</a>

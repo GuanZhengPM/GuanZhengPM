@@ -38,9 +38,13 @@ ASR models with similar overall accuracy can differ sharply in how well they rec
 **[From Matching Models to Recruiting Agents](https://arxiv.org/abs/2609.04286)** &nbsp; <sub>arXiv&nbsp;preprint&nbsp;·&nbsp;Sep&nbsp;2026</sub><br>
 We trace the evolution of AI in recruiting from job matching and recommendation systems to autonomous recruiting agents. As AI takes on entire recruiting tasks, how should we redefine and assess its capabilities?
 
-<details>
-<summary>Token usage · Tokscale</summary>
+<br>
 
-<a href="https://tokscale.ai/u/GuanZhengPM"><img width="600" src="./assets/tokscale.svg" alt="Token usage chart"></a>
-
-</details>
+<a href="https://tokscale.ai/u/GuanZhengPM">
+  <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/tokscale-mobile-dark.svg">
+    <source media="(max-width: 600px)" srcset="assets/tokscale-mobile.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/tokscale-dark.svg">
+    <img src="assets/tokscale-en.svg" width="100%" alt="Coding Agent Token Usage · Tokscale">
+  </picture>
+</a>

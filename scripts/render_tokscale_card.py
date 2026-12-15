@@ -382,77 +382,104 @@ def render_desktop_strip(m: dict, mode: str, lang: str) -> str:
 """
 
 
-def render_mobile_strip(m: dict, mode: str, lang: str) -> str:
-    """Mobile bottom-docked rooftop strip (viewBox 426x148, width 1136x395, bottom rx=6 matching sky-mobile rx=4/284)."""
+def _mobile_inner_group(m: dict, mode: str, lang: str, prefix: str) -> tuple[str, str]:
     p = PALETTES[mode]
-    w, h, r = 426, 148, 6
+    w, h = 426, 128
 
     if lang == "zh":
         l_tok, l_cost = "Token 消耗", "API 等效花费"
         l_heat = "近一年每日热力"
         l_agent, l_model = "工具", "模型"
         tag_off = 25.0
-        aria = f"@{m['username']} 的 Coding Agent Token 消耗与模型工具分布"
     else:
         l_tok, l_cost = "Total Tokens", "Est. API Cost"
         l_heat = "52-Week Activity"
         l_agent, l_model = "Agents", "Models"
         tag_off = 36.0
-        aria = f"Coding Agent token usage for @{m['username']}"
 
-    # 53 weeks across x=16..410 (394px): 53 * (5.9 + 1.56) - 1.56 = 393.82px, height = 7 * 7.46 - 1.56 = 50.66px (y=40..90.66)
-    hx, hy = 16.0, 40.0
-    hw = 53 * 7.46 - 1.56
-    grid_svg = render_grid(m["weeks"], x=hx, y=hy, cell=5.9, gap=1.56, rx=1.3, colors=p["heat"])
+    # Sleek 53x7 grid: 53 * (5.9 + 1.56) - 1.56 = 393.82px, height = 7 * (4.8 + 1.3) - 1.3 = 41.4px?
+    # Keep square cells! 53 * (5.85 + 1.55) - 1.55 = 390.65px (x=17.5..408.15), height = 7 * 7.4 - 1.55 = 50.25px?
+    # Or slightly tighter margin: y=33..78 (cell=5.2, gap=1.35 -> 53*6.55 - 1.35 = 345.8px? No, full width 394px looks best!)
+    # With cell=5.85, gap=1.55 (width 390.65px at x=17.5, height 50.25px at y=33..83.25):
+    hx, hy = 17.5, 33.0
+    hw = 53 * 7.4 - 1.55
+    grid_svg = render_grid(m["weeks"], x=hx, y=hy, cell=5.85, gap=1.55, rx=1.25, colors=p["heat"])
 
     swatches = []
-    sw_x0 = hx + hw - (5 * 4.6 + 4 * 1.8)
+    sw_x0 = hx + hw - (5 * 4.4 + 4 * 1.7)
     for i in range(5):
         swatches.append(
-            f'    <rect x="{fmt_num(sw_x0 + i * 6.4)}" y="24.5" width="4.6" height="4.6" rx="1" fill="{p["heat"][i]}"/>'
+            f'      <rect x="{fmt_num(sw_x0 + i * 6.1)}" y="19.5" width="4.4" height="4.4" rx="1" fill="{p["heat"][i]}"/>'
         )
 
     b1 = render_tagged_bar(
-        bid="m-c", x=16.0, w=394.0, bar_y=101.0, bar_h=4.2, legend_y=117.0,
-        tag=l_agent, tag_offset=tag_off, items=m["clients"], pal=p["pal_c"], p=p, fs=8.8
+        bid=f"{prefix}-c", x=16.0, w=394.0, bar_y=91.5, bar_h=4.0, legend_y=105.5,
+        tag=l_agent, tag_offset=tag_off, items=m["clients"], pal=p["pal_c"], p=p, fs=8.6
     )
     b2 = render_tagged_bar(
-        bid="m-m", x=16.0, w=394.0, bar_y=124.0, bar_h=4.2, legend_y=140.0,
-        tag=l_model, tag_offset=tag_off, items=m["models"], pal=p["pal_m"], p=p, fs=8.8
+        bid=f"{prefix}-m", x=16.0, w=394.0, bar_y=111.5, bar_h=4.0, legend_y=125.5,
+        tag=l_model, tag_offset=tag_off, items=m["models"], pal=p["pal_m"], p=p, fs=8.6
     )
 
-    clip_path = f"M0 -4h{w}v{h + 4 - r}a{r} {r} 0 0 1-{r} {r}H{r}a{r} {r} 0 0 1-{r}-{r}V-4z"
-
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1136" height="395" viewBox="0 0 {w} {h}" fill="none" role="img" aria-label="{html.escape(aria)}">
-  <defs>
-    <style>text {{ font-variant-numeric: tabular-nums; }}</style>
-    <linearGradient id="m-base-bg" x1="0" y1="0" x2="0" y2="1">
+    grad_def = f"""    <linearGradient id="{prefix}-bg" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="{p['base_top']}"/>
       <stop offset="100%" stop-color="{p['base_bot']}"/>
-    </linearGradient>
+    </linearGradient>"""
+
+    body = f"""    <rect y="-4" width="{w}" height="{h + 4}" fill="url(#{prefix}-bg)"/>
+    <text x="16" y="12" font-size="8.6" fill="{p['ink_dim']}" font-family="{FONT_SANS}">{l_tok}</text>
+    <text x="16" y="27.5" font-size="16" font-weight="700" fill="{p['hero_gold']}" font-family="{FONT_MONO}">{m['tokens']}</text>
+    <text x="106" y="12" font-size="8.6" fill="{p['ink_dim']}" font-family="{FONT_SANS}">{l_cost}</text>
+    <text x="106" y="27.5" font-size="16" font-weight="700" fill="{p['hero_sec']}" font-family="{FONT_MONO}">{m['cost']}</text>
+    <text x="{fmt_num(sw_x0 - 6)}" y="24" font-size="8.4" fill="{p['ink_dim']}" text-anchor="end" font-family="{FONT_SANS}">{l_heat}</text>
+{chr(10).join(swatches)}
+{grid_svg}
+    <line x1="16" y1="86.5" x2="410" y2="86.5" stroke="{p['divider']}"/>
+{b1}
+{b2}"""
+    return grad_def, body
+
+
+def render_mobile_strip(m: dict, mode: str, lang: str) -> str:
+    """Mobile bottom-docked rooftop strip (viewBox 426x128). Supports 'light', 'dark', or 'auto' CSS media switching."""
+    w, h, r = 426, 128, 6
+    aria = (
+        f"@{m['username']} 的 Coding Agent Token 消耗与模型工具分布"
+        if lang == "zh"
+        else f"Coding Agent token usage for @{m['username']}"
+    )
+    clip_path = f"M0 -4h{w}v{h + 4 - r}a{r} {r} 0 0 1-{r} {r}H{r}a{r} {r} 0 0 1-{r}-{r}V-4z"
+
+    if mode == "auto":
+        g_l, b_l = _mobile_inner_group(m, "light", lang, "ml")
+        g_d, b_d = _mobile_inner_group(m, "dark", lang, "md")
+        return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1136" height="341" viewBox="0 0 {w} {h}" fill="none" role="img" aria-label="{html.escape(aria)}">
+  <defs>
+    <style>text {{ font-variant-numeric: tabular-nums; }} .dark {{ display: none; }} @media (prefers-color-scheme: dark) {{ .light {{ display: none; }} .dark {{ display: inline; }} }}</style>
+{g_l}
+{g_d}
     <clipPath id="m-dock"><path d="{clip_path}"/></clipPath>
   </defs>
   <g clip-path="url(#m-dock)">
-    <rect y="-4" width="{w}" height="{h + 4}" fill="url(#m-base-bg)"/>
+    <g class="light">
+{b_l}
+    </g>
+    <g class="dark">
+{b_d}
+    </g>
+  </g>
+</svg>
+"""
 
-    <!-- Top Strip: 2 Hero KPIs on Left + Heatmap Label & Scale on Right -->
-    <text x="16" y="15" font-size="8.8" fill="{p['ink_dim']}" font-family="{FONT_SANS}">{l_tok}</text>
-    <text x="16" y="32" font-size="17" font-weight="700" fill="{p['hero_gold']}" font-family="{FONT_MONO}">{m['tokens']}</text>
-
-    <text x="108" y="15" font-size="8.8" fill="{p['ink_dim']}" font-family="{FONT_SANS}">{l_cost}</text>
-    <text x="108" y="32" font-size="17" font-weight="700" fill="{p['hero_sec']}" font-family="{FONT_MONO}">{m['cost']}</text>
-
-    <text x="{fmt_num(sw_x0 - 6)}" y="29" font-size="8.6" fill="{p['ink_dim']}" text-anchor="end" font-family="{FONT_SANS}">{l_heat}</text>
-{chr(10).join(swatches)}
-
-    <!-- Middle Strip: Full 53x7 Heatmap -->
-{grid_svg}
-
-    <line x1="16" y1="95" x2="410" y2="95" stroke="{p['divider']}"/>
-
-    <!-- Bottom Strip: Agent Clients & Model Families -->
-{b1}
-{b2}
+    g_s, b_s = _mobile_inner_group(m, mode, lang, "ms")
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1136" height="341" viewBox="0 0 {w} {h}" fill="none" role="img" aria-label="{html.escape(aria)}">
+  <defs>
+    <style>text {{ font-variant-numeric: tabular-nums; }}</style>
+{g_s}
+    <clipPath id="m-dock"><path d="{clip_path}"/></clipPath>
+  </defs>
+  <g clip-path="url(#m-dock)">
+{b_s}
   </g>
 </svg>
 """
@@ -475,11 +502,11 @@ def main() -> None:
         "tokscale.svg": render_desktop_strip(metrics, "light", "en"),
         "tokscale-en.svg": render_desktop_strip(metrics, "light", "en"),
         "tokscale-dark.svg": render_desktop_strip(metrics, "dark", "en"),
-        "tokscale-mobile.svg": render_mobile_strip(metrics, "light", "en"),
+        "tokscale-mobile.svg": render_mobile_strip(metrics, "auto", "en"),
         "tokscale-mobile-dark.svg": render_mobile_strip(metrics, "dark", "en"),
         "tokscale-zh.svg": render_desktop_strip(metrics, "light", "zh"),
         "tokscale-zh-dark.svg": render_desktop_strip(metrics, "dark", "zh"),
-        "tokscale-zh-mobile.svg": render_mobile_strip(metrics, "light", "zh"),
+        "tokscale-zh-mobile.svg": render_mobile_strip(metrics, "auto", "zh"),
         "tokscale-zh-mobile-dark.svg": render_mobile_strip(metrics, "dark", "zh"),
     }
 

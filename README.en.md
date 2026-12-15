@@ -2,15 +2,15 @@
 [Blog](https://guanzhengpm.github.io/)&nbsp;·&nbsp;[Google&nbsp;Scholar](https://scholar.google.com/citations?user=QZ43KEIAAAAJ)&nbsp;·&nbsp;[简体中文](README.md)
 
 <div><picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/sky-mobile-dark.svg?v=3">
-  <source media="(max-width: 600px)" srcset="assets/sky-mobile.svg?v=3">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/sky-dark.svg?v=3">
-  <img src="assets/sky.svg?v=3" width="100%" align="top" alt="The Temple of Heaven, CCTV Headquarters and China Zun with a stargazing cat, a coding red panda, and a Siamese cat transcribing podcasts">
+  <source media="(max-width: 600px)" srcset="assets/sky-mobile.svg?v=4">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/sky-dark.svg?v=4">
+  <source media="(prefers-color-scheme: light)" srcset="assets/sky.svg?v=4">
+  <img src="assets/sky.svg?v=4" width="100%" align="top" alt="The Temple of Heaven, CCTV Headquarters and China Zun with a stargazing cat, a coding red panda, and a Siamese cat transcribing podcasts">
 </picture><a href="https://tokscale.ai/u/GuanZhengPM"><picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/tokscale-mobile-dark.svg?v=3">
-  <source media="(max-width: 600px)" srcset="assets/tokscale-mobile.svg?v=3">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/tokscale-dark.svg?v=3">
-  <img src="assets/tokscale-en.svg?v=3" width="100%" align="top" alt="Coding Agent Token Usage · Tokscale">
+  <source media="(max-width: 600px)" srcset="assets/tokscale-mobile.svg?v=4">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/tokscale-dark.svg?v=4">
+  <source media="(prefers-color-scheme: light)" srcset="assets/tokscale-en.svg?v=4">
+  <img src="assets/tokscale-en.svg?v=4" width="100%" align="top" alt="Coding Agent Token Usage · Tokscale">
 </picture></a></div>
 
 ### Coding Agents

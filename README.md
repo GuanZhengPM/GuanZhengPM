@@ -2,15 +2,15 @@
 [博客](https://guanzhengpm.github.io/)&nbsp;·&nbsp;[Google&nbsp;Scholar](https://scholar.google.com/citations?user=QZ43KEIAAAAJ)&nbsp;·&nbsp;[English](README.en.md)
 
 <div><picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/sky-mobile-dark.svg?v=3">
-  <source media="(max-width: 600px)" srcset="assets/sky-mobile.svg?v=3">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/sky-dark.svg?v=3">
-  <img src="assets/sky.svg?v=3" width="100%" align="top" alt="北京天坛祈年殿、央视总部大楼和中国尊，屋顶上有观星的奶牛猫、写代码的小熊猫和听播客翻译的暹罗猫">
+  <source media="(max-width: 600px)" srcset="assets/sky-mobile.svg?v=4">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/sky-dark.svg?v=4">
+  <source media="(prefers-color-scheme: light)" srcset="assets/sky.svg?v=4">
+  <img src="assets/sky.svg?v=4" width="100%" align="top" alt="北京天坛祈年殿、央视总部大楼和中国尊，屋顶上有观星的奶牛猫、写代码的小熊猫和听播客翻译的暹罗猫">
 </picture><a href="https://tokscale.ai/u/GuanZhengPM"><picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/tokscale-zh-mobile-dark.svg?v=3">
-  <source media="(max-width: 600px)" srcset="assets/tokscale-zh-mobile.svg?v=3">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/tokscale-zh-dark.svg?v=3">
-  <img src="assets/tokscale-zh.svg?v=3" width="100%" align="top" alt="Coding Agent Token 消耗与模型工具分布 · Tokscale">
+  <source media="(max-width: 600px)" srcset="assets/tokscale-zh-mobile.svg?v=4">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/tokscale-zh-dark.svg?v=4">
+  <source media="(prefers-color-scheme: light)" srcset="assets/tokscale-zh.svg?v=4">
+  <img src="assets/tokscale-zh.svg?v=4" width="100%" align="top" alt="Coding Agent Token 消耗与模型工具分布 · Tokscale">
 </picture></a></div>
 
 ### Coding Agent

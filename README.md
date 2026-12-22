@@ -1,5 +1,5 @@
 **Coding Agent · ASR · 求职招聘**<br>
-[博客](https://guanzhengpm.github.io/)&nbsp;·&nbsp;[Google&nbsp;Scholar](https://scholar.google.com/citations?user=QZ43KEIAAAAJ)&nbsp;·&nbsp;[English](README.en.md)
+[个人主页](https://guanzhengpm.github.io/home/)&nbsp;·&nbsp;[博客](https://guanzhengpm.github.io/)&nbsp;·&nbsp;[Google&nbsp;Scholar](https://scholar.google.com/citations?user=QZ43KEIAAAAJ)&nbsp;·&nbsp;[English](README.en.md)
 
 <div><picture>
   <source media="(max-width: 600px)" srcset="assets/sky-mobile.svg?v=4">
